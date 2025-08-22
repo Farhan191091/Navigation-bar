@@ -1,0 +1,107 @@
+*{
+    font-family: "Arimo", sans-serif;
+    margin: 0;
+    padding: 0;
+    font-weight: 700;
+    font-style: normal;
+}
+.container{
+    height: 100vh;
+    background-image: url(photo.jpg);
+    background-size: cover;
+}
+.btn_one i{
+    color: white;
+    position: absolute;
+    font-size: 16px;
+    font-weight: 700px;
+    left: 15px;
+    line-height: 60px;
+    transition: all 0.3s linear;
+  
+}
+.sidebar_menu{
+    position: fixed;
+    height: 100vh;
+    width: 300px;
+    left: -300px;
+    background-color:rgba(255, 255, 255, 0.1);
+    box-shadow: 0 0 6px rgba(255, 255, 255, 0.5);
+    transition: all 0.3s linear;
+}
+.sidebar_menu .logo{
+    position: absolute;
+    width: 100%;
+    line-height: 60px;
+    box-shadow: 0 0 6px rgba(255, 255, 255, 0.2);
+    height: 50px;
+    
+}
+.sidebar_menu .logo a{
+    position: absolute;
+    left:50px;
+    color: white;
+    font-size: 20px;
+    font-weight: 500px;
+    text-decoration: none;
+}
+
+.btn_two i{
+    color: white;
+    position: absolute;
+    font-size: 16px;
+    font-weight: 700px;
+    left: 270px;
+    top: 20px;
+    transition: all 0.3s linear;
+}
+.sidebar_menu .menu{
+    position: absolute;
+    width: 100%;
+    top:80px;
+}
+.sidebar_menu .menu li{
+    margin-top: 6px;
+    padding: 14px 20px;
+
+}
+.sidebar_menu .menu i,a{
+    color: rgba(255, 255, 255, 0.8);
+    text-decoration: none;
+    padding-left: 10px;
+    font-weight: 500;
+    font-size: 20px;
+}
+.sidebar_menu .social_media{
+    position: absolute;
+    width: 100%;
+    bottom: 50px;
+    left: 20%;
+    opacity: 0.5;
+}
+#check{
+    display: none;
+}
+.sidebar_menu .menu li:hover{
+    box-shadow: 0 0 6px rgba(255, 255, 255, 0.2);
+
+}
+.sidebar_menu .social_media i:hover{
+    opacity: 1;
+    transform: scale(1.5);
+}
+.btn_one i:hover{
+    cursor: pointer;
+    font-size: 25px;
+}
+.btn_two i:hover{
+    cursor: pointer;
+    font-size: 25px;
+}
+
+#check:checked ~ .sidebar_menu{
+    left:0;
+}
+#check:checked ~ .btn_one{
+    opacity: 0;
+}
